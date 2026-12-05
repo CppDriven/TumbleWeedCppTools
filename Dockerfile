@@ -8,7 +8,7 @@ RUN zypper --non-interactive refresh && \
     zypper clean -a
 
 RUN \
-    git clone --branch v4.4.3 --depth=1 https://github.com/Kitware/CMake.git \
+    git clone --branch v4.5.1 --depth=1 https://github.com/Kitware/CMake.git \
     && cd CMake \
     && ./bootstrap --parallel=$(nproc) && make -j $(nproc) && make install \
     && cd .. \
@@ -33,7 +33,7 @@ RUN \
     && rm -rf cppcheck
 
 RUN \
-    git clone --branch VALGRIND_3_27_1 --depth=1 https://sourceware.org/git/valgrind.git \
+    git clone --branch VALGRIND_3_28_0 --depth=1 https://sourceware.org/git/valgrind.git \
     && cd valgrind \
     && ./autogen.sh \
     && ./configure && make -j $(nproc) && make install \
