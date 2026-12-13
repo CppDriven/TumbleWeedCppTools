@@ -2,7 +2,7 @@
 
 # TumbleWeed CPP Tools
 
-This is a docker container based upon OpenSuse TumbleWeed, providing several important C++ development tools. While this OS has very recent tools, several are being manually in the docker image recipe, so we have full control even if the OS base image might be lagging behind.
+This is a docker container based upon OpenSuse TumbleWeed, providing several important C++ development tools. While this OS has very recent tools, several are being manually built in the docker image recipe, so we have full control even if the OS base image might be lagging behind.
 
 ## From the OS
 - GCC
@@ -19,7 +19,7 @@ This is a docker container based upon OpenSuse TumbleWeed, providing several imp
 
 # Quick Start
 
-### Fetch the container
+## Fetch the container
 
 ``` sh
 docker pull ghcr.io/cppdriven/tumbleweedcpptools:latest
