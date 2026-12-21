@@ -8,7 +8,7 @@ RUN zypper --non-interactive refresh && \
     zypper clean -a
 
 RUN \
-    git clone --branch v4.5.1 --depth=1 https://github.com/Kitware/CMake.git \
+    git clone --branch v4.5.2 --depth=1 https://github.com/Kitware/CMake.git \
     && cd CMake \
     && ./bootstrap --parallel=$(nproc) && make -j $(nproc) && make install \
     && cd .. \
