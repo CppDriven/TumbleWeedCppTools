@@ -3,7 +3,8 @@ FROM opensuse/tumbleweed:latest
 # Update and install packages using Zypper
 RUN zypper --non-interactive refresh && \
     zypper --non-interactive install make gcc gcc-c++ git-core binutils libopenssl-3-devel && \
-    zypper --non-interactive install clang libc++1 libc++-devel && \
+    zypper --non-interactive install clang libc++1 libc++-devel lld && \
+    zypper --non-interactive install mold && \
     zypper --non-interactive install autoconf automake libtool && \
     zypper clean -a
 
