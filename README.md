@@ -8,6 +8,7 @@ This is a docker container based upon OpenSuse TumbleWeed, providing several imp
 - GCC
 - Clang
 - Make
+- mold
 - automake/autconf/libtool -> in order to build Valgrind
 
 ## Manually build
